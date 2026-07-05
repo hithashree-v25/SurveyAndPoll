@@ -1,0 +1,22 @@
+# Database files (contains real user data - never push!)
+config/database.sqlite
+config/*.sqlite
+*.sqlite
+*.db
+
+# Environment / config secrets
+.env
+my.ini
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE files
+.vscode/
+.idea/
+
+# PHP logs
+*.log
+error_log
